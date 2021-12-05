@@ -1,4 +1,4 @@
-# Welcome to ET: Legacy Scrims FAQ!
+# Welcome to ET: Legacy Competitive FAQ!
 
 ### 1. What is ET: Legacy and Legacy?
 https://github.com/ET-Legacy-Competitive/faq/wiki/What-is-ET:-Legacy-and-Legacy%3F
